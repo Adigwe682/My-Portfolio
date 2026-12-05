@@ -1,0 +1,15 @@
+{
+  "name": "adigwe-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Adigwe Emmanuel Chukwunonso — Web Developer & IT Specialist",
+  "scripts": {
+    "build": "tailwindcss -i ./css/style.css -o ./output.css",
+    "watch": "tailwindcss -i ./css/style.css -o ./output.css --watch"
+  },
+  "author": "Adigwe Emmanuel Chukwunonso",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

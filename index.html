@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adigwe Emmanuel Chukwunonso — Web Developer & IT Specialist</title>
+  <meta name="description" content="Portfolio of Adigwe Emmanuel Chukwunonso — web developer and IT specialist based in Port Harcourt, Nigeria. React, Node.js, Tailwind CSS, IT support, networking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="./output.css" rel="stylesheet" />
+</head>
+<body class="bg-white text-zinc-800 font-sans antialiased">
+
+  <!-- ================= HEADER ================= -->
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-zinc-200/80 bg-white/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-5 py-3.5">
+      <a href="#top" class="text-sm font-bold tracking-tight text-zinc-900">
+        Adigwe E. <span class="text-blue-600">Chukwunonso</span>
+      </a>
+
+      <div class="hidden items-center gap-6 md:flex">
+        <a href="#about" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">About</a>
+        <a href="#skills" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">Skills</a>
+        <a href="#experience" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">Experience</a>
+        <a href="#work" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">Work</a>
+        <a href="#education" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">Education</a>
+        <a href="#contact" class="text-sm font-medium text-zinc-600 hover:text-zinc-900">Contact</a>
+        <a href="./Adigwe-Emmanuel-Chukwunonso-CV.pdf" download class="rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-white hover:bg-zinc-700">Download CV</a>
+      </div>
+
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="rounded-md p-2 text-zinc-700 hover:bg-zinc-100 md:hidden">
+        <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </nav>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden border-t border-zinc-200 bg-white px-5 py-4 md:hidden">
+      <div class="flex flex-col gap-3">
+        <a href="#about" class="menu-link py-1 text-sm font-medium text-zinc-700">About</a>
+        <a href="#skills" class="menu-link py-1 text-sm font-medium text-zinc-700">Skills</a>
+        <a href="#experience" class="menu-link py-1 text-sm font-medium text-zinc-700">Experience</a>
+        <a href="#work" class="menu-link py-1 text-sm font-medium text-zinc-700">Work</a>
+        <a href="#education" class="menu-link py-1 text-sm font-medium text-zinc-700">Education</a>
+        <a href="#contact" class="menu-link py-1 text-sm font-medium text-zinc-700">Contact</a>
+        <a href="./Adigwe-Emmanuel-Chukwunonso-CV.pdf" download class="mt-1 rounded-lg bg-zinc-900 px-4 py-2.5 text-center text-sm font-semibold text-white">Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="pt-16">
+
+    <!-- ================= HERO ================= -->
+    <section class="mx-auto max-w-5xl px-5 pb-16 pt-14 md:pb-24 md:pt-24">
+      <p class="reveal mb-4 inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-600">
+        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+        Open to work — 2026
+      </p>
+
+      <h1 class="reveal max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight text-zinc-900 md:text-6xl">
+        Web Developer &amp; IT Specialist building things that <span class="text-blue-600">actually work</span>.
+      </h1>
+
+      <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-zinc-600 md:text-lg">
+        I'm Adigwe Emmanuel Chukwunonso. I build responsive web apps with React, Node.js and Tailwind CSS,
+        and I keep production systems running — networks, hardware, the lot.
+        Three years of IT support across banking and e-commerce taught me how software behaves when real
+        people depend on it.
+      </p>
+
+      <div class="reveal mt-8 flex flex-wrap items-center gap-3">
+        <a href="#work" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700">View my work</a>
+        <a href="#contact" class="rounded-lg border border-zinc-300 px-5 py-3 text-sm font-semibold text-zinc-800 hover:bg-zinc-50">Get in touch</a>
+        <a href="./Adigwe-Emmanuel-Chukwunonso-CV.pdf" download class="rounded-lg px-5 py-3 text-sm font-semibold text-blue-600 hover:bg-blue-50">Download CV ↓</a>
+      </div>
+
+      <dl class="reveal mt-12 grid grid-cols-2 gap-6 border-t border-zinc-200 pt-8 md:grid-cols-4">
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Based in</dt>
+          <dd class="mt-1 text-sm font-semibold text-zinc-900">Port Harcourt, Nigeria</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Focus</dt>
+          <dd class="mt-1 text-sm font-semibold text-zinc-900">Frontend &amp; IT Support</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Stack</dt>
+          <dd class="mt-1 text-sm font-semibold text-zinc-900">React · Node · Tailwind</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Experience</dt>
+          <dd class="mt-1 text-sm font-semibold text-zinc-900">3+ years in IT</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="border-y border-zinc-200 bg-zinc-50">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">About</h2>
+        <div class="mt-5 grid gap-10 md:grid-cols-5">
+          <div class="md:col-span-3">
+            <p class="reveal text-lg leading-relaxed text-zinc-700">
+              I started out writing HTML and CSS at NIIT, and turned it into a career that spans
+              <strong class="font-semibold text-zinc-900"> three industries</strong>: banking (Access Bank),
+              e-commerce (Pack'N'Pay) and petroleum (NNPC). Today I split my time between building
+              web applications and keeping IT systems healthy.
+            </p>
+            <p class="reveal mt-4 leading-relaxed text-zinc-600">
+              At Access Bank I maintained IT systems across three branches — LANs, ATMs, banking software,
+              the daily fires. Before that I kept an e-commerce store online and worked with Odoo developers
+              on fixes. That background shows in how I code: I build for the person on the other end of
+              the screen, not for the demo.
+            </p>
+            <p class="reveal mt-4 leading-relaxed text-zinc-600">
+              When I'm not shipping code or resetting someone's password, I trade XAUUSD.
+              Risk management there taught me the same lesson production teaches — protect the downside first.
+            </p>
+          </div>
+          <div class="reveal md:col-span-2">
+            <div class="rounded-xl border border-zinc-200 bg-white p-6">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-zinc-500">Quick facts</h3>
+              <ul class="mt-4 space-y-3 text-sm text-zinc-700">
+                <li class="flex gap-3"><span class="text-zinc-400">🎓</span> B.Sc. Computer Science — Second Class Upper</li>
+                <li class="flex gap-3"><span class="text-zinc-400">💼</span> IT Support Specialist, Access Bank (2023–2026)</li>
+                <li class="flex gap-3"><span class="text-zinc-400">🛠️</span> React · Node.js · Express · MongoDB · Tailwind</li>
+                <li class="flex gap-3"><span class="text-zinc-400">🔐</span> Security-aware: phishing, safe data handling</li>
+                <li class="flex gap-3"><span class="text-zinc-400">📡</span> LAN/WAN, TCP/IP, DNS, DHCP, Wireshark</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+      <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">Skills</h2>
+      <p class="reveal mt-3 max-w-2xl text-zinc-600">The tools I use day to day, grouped by what they do.</p>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">Frontend</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">HTML5</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">CSS3</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">JavaScript (ES6+)</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">React.js</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Tailwind CSS</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">Backend</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Node.js</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Express.js</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">REST APIs</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">MongoDB</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Mongoose</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">JWT Auth</span>
+          </div>
+        </div>
+
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">IT Support &amp; Systems</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Troubleshooting</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Hardware Support</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">System Maintenance</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Software Deployment</span>
+          </div>
+        </div>
+
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">Networking &amp; Security</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">LAN/WAN Setup</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">TCP/IP</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">DNS / DHCP</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Firewall Config</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Cyber Awareness</span>
+          </div>
+        </div>
+
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">CMS &amp; Content</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">WordPress</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Theme Setup</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Site Customization</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Product Listings</span>
+          </div>
+        </div>
+
+        <div class="reveal rounded-xl border border-zinc-200 p-5">
+          <h3 class="text-sm font-bold text-zinc-900">Tools &amp; Platforms</h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Git / GitHub</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Postman</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">Wireshark</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">VMware</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">VirtualBox</span>
+            <span class="rounded-md bg-zinc-100 px-2.5 py-1 text-xs font-medium text-zinc-700">PRTG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="border-t border-zinc-200 bg-zinc-50">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">Experience</h2>
+        <p class="reveal mt-3 max-w-2xl text-zinc-600">Where I've worked, and what I actually did there.</p>
+
+        <ol class="mt-10 space-y-8">
+          <li class="reveal relative border-l-2 border-blue-600 pl-6">
+            <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-blue-600"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-lg font-bold text-zinc-900">IT Support Specialist</h3>
+              <span class="text-sm font-medium text-zinc-500">Sep 2023 – 2026</span>
+            </div>
+            <p class="text-sm font-semibold text-blue-600">Access Bank Plc · Port Harcourt, Nigeria</p>
+            <ul class="mt-3 space-y-2 text-sm leading-relaxed text-zinc-600">
+              <li>• Managed IT systems across three branches, keeping downtime minimal and operations smooth.</li>
+              <li>• Diagnosed and resolved hardware and software issues on banking systems.</li>
+              <li>• Installed and configured bank-specific software to security and compliance standards.</li>
+              <li>• Provided LAN technical support — stable, secure connectivity.</li>
+              <li>• ATM maintenance and troubleshooting for uninterrupted customer service.</li>
+            </ul>
+          </li>
+
+          <li class="reveal relative border-l-2 border-zinc-200 pl-6">
+            <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-zinc-300"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-lg font-bold text-zinc-900">IT &amp; E-Commerce Support</h3>
+              <span class="text-sm font-medium text-zinc-500">Jan – Aug 2023</span>
+            </div>
+            <p class="text-sm font-semibold text-blue-600">Pack'N'Pay · Port Harcourt, Nigeria</p>
+            <ul class="mt-3 space-y-2 text-sm leading-relaxed text-zinc-600">
+              <li>• Maintained the company's e-commerce website — seamless UX, minimal downtime.</li>
+              <li>• Uploaded and updated product listings with accurate descriptions and pricing.</li>
+              <li>• Kept router connectivity stable for day-to-day business operations.</li>
+              <li>• Worked with Odoo developers to resolve site downtime and technical issues.</li>
+            </ul>
+          </li>
+
+          <li class="reveal relative border-l-2 border-zinc-200 pl-6">
+            <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-zinc-300"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-lg font-bold text-zinc-900">Industrial Trainee — Supply Chain</h3>
+              <span class="text-sm font-medium text-zinc-500">Jan – Dec 2018</span>
+            </div>
+            <p class="text-sm font-semibold text-blue-600">NNPC · Nigeria</p>
+            <ul class="mt-3 space-y-2 text-sm leading-relaxed text-zinc-600">
+              <li>• Oversaw storekeeping with accurate inventory and stock records.</li>
+              <li>• Coordinated supply and distribution of equipment and materials.</li>
+              <li>• Assisted in procurement bid creation and documentation.</li>
+              <li>• Streamlined supply chain processes to cut delays.</li>
+            </ul>
+          </li>
+
+          <li class="reveal relative border-l-2 border-zinc-200 pl-6">
+            <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-zinc-300"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-lg font-bold text-zinc-900">Sales Representative</h3>
+              <span class="text-sm font-medium text-zinc-500">Oct – Dec 2017</span>
+            </div>
+            <p class="text-sm font-semibold text-blue-600">Globus Super-Market · Nigeria</p>
+            <ul class="mt-3 space-y-2 text-sm leading-relaxed text-zinc-600">
+              <li>• Assisted customers with inquiries, selections and purchases.</li>
+              <li>• Managed inventory and kept shelves stocked and organised.</li>
+              <li>• Handled cash and card transactions accurately; resolved complaints.</li>
+              <li>• Supported stock-taking and reporting for inventory control.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section id="work" class="border-t border-zinc-200">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">Selected Work</h2>
+        <p class="reveal mt-3 max-w-2xl text-zinc-600">Projects I've built for clients and for myself.</p>
+
+        <div class="mt-8 grid gap-5 md:grid-cols-2">
+          <a href="https://houzehunt.com" target="_blank" rel="noopener" class="reveal group rounded-xl border border-zinc-200 p-6 transition hover:border-blue-300 hover:shadow-md">
+            <div class="flex items-start justify-between">
+              <span class="text-2xl">🏠</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400 group-hover:text-blue-600">Visit →</span>
+            </div>
+            <h3 class="mt-4 text-lg font-bold text-zinc-900">Houzehunt</h3>
+            <p class="text-sm font-semibold text-blue-600">Real Estate Platform</p>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-600">
+              Full-stack platform built with React, Node.js, Express and MongoDB: property listings,
+              agent verification, inspection booking, JWT auth with role-based access (Admin / Agent /
+              Seeker), Cloudinary uploads and Brevo SMTP email.
+            </p>
+            <p class="mt-3 text-xs font-medium text-zinc-500">React · Node · Express · MongoDB · Tailwind</p>
+          </a>
+
+          <a href="https://theprincee.com" target="_blank" rel="noopener" class="reveal group rounded-xl border border-zinc-200 p-6 transition hover:border-blue-300 hover:shadow-md">
+            <div class="flex items-start justify-between">
+              <span class="text-2xl">🚛</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400 group-hover:text-blue-600">Visit →</span>
+            </div>
+            <h3 class="mt-4 text-lg font-bold text-zinc-900">The Prince Trucks</h3>
+            <p class="text-sm font-semibold text-blue-600">WordPress · Dec 2024</p>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-600">
+              Professional trucking website showcasing available trucks and consumables.
+              Clean layout for easy browsing, contact features for direct client communication,
+              fully responsive and mobile-optimised.
+            </p>
+            <p class="mt-3 text-xs font-medium text-zinc-500">WordPress · Responsive Design</p>
+          </a>
+
+          <a href="https://maltavisa-review.vercel.app" target="_blank" rel="noopener" class="reveal group rounded-xl border border-zinc-200 p-6 transition hover:border-blue-300 hover:shadow-md">
+            <div class="flex items-start justify-between">
+              <span class="text-2xl">✈️</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400 group-hover:text-blue-600">Visit →</span>
+            </div>
+            <h3 class="mt-4 text-lg font-bold text-zinc-900">Malta Visa Review</h3>
+            <p class="text-sm font-semibold text-blue-600">Visa Application Tool</p>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-600">
+              A focused tool that walks applicants through the Malta visa process clearly —
+              structured content, fast load, no fluff.
+            </p>
+            <p class="mt-3 text-xs font-medium text-zinc-500">React · Tailwind CSS</p>
+          </a>
+
+          <a href="https://skleanz.netlify.app" target="_blank" rel="noopener" class="reveal group rounded-xl border border-zinc-200 p-6 transition hover:border-blue-300 hover:shadow-md">
+            <div class="flex items-start justify-between">
+              <span class="text-2xl">🎓</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400 group-hover:text-blue-600">Visit →</span>
+            </div>
+            <h3 class="mt-4 text-lg font-bold text-zinc-900">Skleanz</h3>
+            <p class="text-sm font-semibold text-blue-600">Education Platform</p>
+            <p class="mt-3 text-sm leading-relaxed text-zinc-600">
+              Education platform with a clean, accessible interface built mobile-first —
+              courses and content presented without clutter.
+            </p>
+            <p class="mt-3 text-xs font-medium text-zinc-500">React · Tailwind CSS</p>
+          </a>
+        </div>
+
+        <p class="reveal mt-6 text-sm text-zinc-500">
+          Also built: <strong class="font-semibold text-zinc-700">Captain's FX</strong> — a responsive
+          financial exchange interface (HTML, JavaScript, Tailwind CSS, 2023).
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION & CERTIFICATIONS ================= -->
+    <section id="education" class="border-t border-zinc-200 bg-zinc-50">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">Education &amp; Certifications</h2>
+
+        <div class="mt-8 grid gap-10 md:grid-cols-2">
+          <div>
+            <h3 class="reveal text-sm font-bold uppercase tracking-wider text-zinc-500">Education</h3>
+            <ol class="mt-5 space-y-5">
+              <li class="reveal border-l-2 border-blue-600 pl-4">
+                <p class="font-bold text-zinc-900">B.Sc. Computer Science</p>
+                <p class="text-sm text-zinc-600">Ignatius Ajuru University, Port Harcourt · 2026</p>
+                <p class="text-xs font-semibold text-emerald-600">Second Class Upper</p>
+              </li>
+              <li class="reveal border-l-2 border-zinc-200 pl-4">
+                <p class="font-bold text-zinc-900">HND Computer Science</p>
+                <p class="text-sm text-zinc-600">Ken Saro-Wiwa Polytechnic, Bori · 2021</p>
+                <p class="text-xs font-semibold text-emerald-600">Upper Credit (3.20)</p>
+              </li>
+              <li class="reveal border-l-2 border-zinc-200 pl-4">
+                <p class="font-bold text-zinc-900">NYSC</p>
+                <p class="text-sm text-zinc-600">Ministry of Lands, Enugu · 2022</p>
+              </li>
+              <li class="reveal border-l-2 border-zinc-200 pl-4">
+                <p class="font-bold text-zinc-900">ND Computer Science</p>
+                <p class="text-sm text-zinc-600">Auchi Polytechnic, Auchi · 2017</p>
+                <p class="text-xs font-semibold text-emerald-600">Upper Credit (3.36)</p>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="reveal text-sm font-bold uppercase tracking-wider text-zinc-500">Certifications</h3>
+            <ul class="mt-5 space-y-4">
+              <li class="reveal rounded-lg border border-zinc-200 bg-white p-4">
+                <p class="font-semibold text-zinc-900">Back-End Web Development</p>
+                <p class="text-sm text-zinc-600">Techcrush · 2026</p>
+                <p class="mt-1 text-xs text-zinc-500">REST APIs, MongoDB/Mongoose, Multer &amp; Cloudinary middleware, Postman, Git, API security.</p>
+              </li>
+              <li class="reveal rounded-lg border border-zinc-200 bg-white p-4">
+                <p class="font-semibold text-zinc-900">Professional Certificate in Systems &amp; Networking</p>
+                <p class="text-sm text-zinc-600">Lintech ICT Academy · 2025</p>
+                <p class="mt-1 text-xs text-zinc-500">LAN/WAN, TCP/IP, DNS, DHCP, Windows Server &amp; Linux admin, firewalls, Wireshark, PRTG, VMware.</p>
+              </li>
+              <li class="reveal rounded-lg border border-zinc-200 bg-white p-4">
+                <p class="font-semibold text-zinc-900">Security Awareness Foundations (SAF)</p>
+                <p class="text-sm text-zinc-600">Access Bank · Dec 2025</p>
+                <p class="mt-1 text-xs text-zinc-500">Phishing detection, password security, safe data handling, workplace information security.</p>
+              </li>
+              <li class="reveal rounded-lg border border-zinc-200 bg-white p-4">
+                <p class="font-semibold text-zinc-900">Front-End Web Development</p>
+                <p class="text-sm text-zinc-600">NIIT Nigeria · 2022</p>
+                <p class="mt-1 text-xs text-zinc-500">HTML, CSS, JavaScript — responsive sites, debugging and performance optimisation.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="border-t border-zinc-200">
+      <div class="mx-auto max-w-5xl px-5 py-16 md:py-20">
+        <h2 class="reveal text-xs font-bold uppercase tracking-widest text-blue-600">Contact</h2>
+        <p class="reveal mt-3 max-w-2xl text-lg leading-relaxed text-zinc-700">
+          Hiring for a dev role, need IT support, or just want to talk shop?
+          My inbox is open — I reply fast.
+        </p>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="mailto:Adigwe83@gmail.com" class="reveal group rounded-xl border border-zinc-200 p-5 hover:border-blue-300 hover:shadow-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Email</p>
+            <p class="mt-1.5 font-semibold text-zinc-900 group-hover:text-blue-600">Adigwe83@gmail.com</p>
+          </a>
+          <a href="tel:+2347065227308" class="reveal group rounded-xl border border-zinc-200 p-5 hover:border-blue-300 hover:shadow-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Phone</p>
+            <p class="mt-1.5 font-semibold text-zinc-900 group-hover:text-blue-600">+234 706 522 7308</p>
+          </a>
+          <a href="https://wa.me/2349096503792" target="_blank" rel="noopener" class="reveal group rounded-xl border border-zinc-200 p-5 hover:border-blue-300 hover:shadow-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500">WhatsApp</p>
+            <p class="mt-1.5 font-semibold text-zinc-900 group-hover:text-blue-600">Chat on WhatsApp</p>
+          </a>
+        </div>
+
+        <div class="reveal mt-10 flex flex-wrap gap-3">
+          <a href="mailto:Adigwe83@gmail.com" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700">Send an email</a>
+          <a href="./Adigwe-Emmanuel-Chukwunonso-CV.pdf" download class="rounded-lg border border-zinc-300 px-5 py-3 text-sm font-semibold text-zinc-800 hover:bg-zinc-50">Download CV</a>
+          <a href="https://github.com/Adigwe682" target="_blank" rel="noopener" class="rounded-lg border border-zinc-300 px-5 py-3 text-sm font-semibold text-zinc-800 hover:bg-zinc-50">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-zinc-200 bg-zinc-50">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-5 py-8 text-sm text-zinc-500 sm:flex-row">
+      <p>© <span id="year">2026</span> Adigwe Emmanuel Chukwunonso. Port Harcourt, Nigeria.</p>
+      <a href="#top" class="font-medium text-zinc-600 hover:text-zinc-900">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
